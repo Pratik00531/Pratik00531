@@ -95,23 +95,6 @@ AI-powered application focused on providing nutritional insights through intelli
 ## 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-patel-17891b23a/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/pratikkpatellll)
-
----
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Pratik00531&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=Pratik00531&theme=radical&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pratik00531&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=Pratik00531&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
 
@@ -120,13 +103,6 @@ AI-powered application focused on providing nutritional insights through intelli
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-
-### 🔝 Top Contributed Repo
-
-![](https://github-contributor-stats.vercel.app/api?username=Pratik00531&limit=5&theme=radical&combine_all_yearly_contributions=true)
-
----
-
 ## 👀 Profile Visitors
 
 [![Profile Visitors](https://komarev.com/ghpvc/?username=Pratik00531&label=Profile%20Views&color=0e75b6&style=for-the-badge)](https://github.com/Pratik00531)
