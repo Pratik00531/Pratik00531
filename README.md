@@ -1,21 +1,17 @@
-# Pratik Patel
+<div align="center">
 
-**Applied AI & Python developer** · B.Tech in Information Technology, Parul University (2026)
+# hey, i'm pratik 👋
 
-I build AI workflows that turn messy inputs into something people can use: plain-English ERP queries, live call transcripts, and repeatable business automations.
+Curious by default. Usually tinkering with something.
 
-[Portfolio](https://pratikpatel.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/pratik-patel-17891b23a/) · [LeetCode](https://leetcode.com/u/Divine09/) · [Codeforces](https://codeforces.com/profile/Pratikkpatelll)
+<img alt="A little purple terminal blinking under a night sky." src="./night-terminal.gif" width="620" />
 
-## Projects
+<br />
 
-- **[108 Saathi](https://github.com/Pratik00531/108-saathi)** — Multilingual voice prototype for ambulance dispatchers. Streams audio over WebSockets, fills a dispatcher review card, and includes 12 synthetic test scenarios. Simulation only; not connected to emergency services. **Top 500 teams**, Scaler × Wispr Flow India Runs on Voice Hackathon, December 2026.
-- **Frappe Intelligence** — Built at Touchstone Foundation. A Python assistant turns plain-English ERPNext requests into validated Frappe ORM queries against MariaDB, with role checks.
-- **Job Discovery Automation** — A scheduled n8n workflow fetches job data through APIs, filters matches, and records them in Google Sheets.
-- **[PrediCare](https://github.com/Pratik00531/Predicare)** — Healthcare assistant prototype with document retrieval using Python, LangChain, FAISS, and Streamlit.
+[![Explore my repos](https://img.shields.io/badge/Explore_my_repos-201733?style=for-the-badge&logo=github&logoColor=E9D5FF)](https://github.com/Pratik00531?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Portfolio-5B21B6?style=for-the-badge&logo=vercel&logoColor=white)](https://pratikpatel.vercel.app/)
+[![Say hi](https://img.shields.io/badge/Say_hi-201733?style=for-the-badge&logo=linkedin&logoColor=E9D5FF)](https://www.linkedin.com/in/pratik-patel-17891b23a/)
 
-## Work
+<img alt="Profile visits" src="https://komarev.com/ghpvc/?username=Pratik00531&amp;label=profile+visits&amp;color=5b21b6&amp;style=flat-square" />
 
-- **Gurubhai Equipments** — Launched and independently run [ChefGurubhai](https://www.instagram.com/chefgurubhai/), an Instagram page with AI-generated characters and approximately 8,000 organic followers. Built a Shopify workflow for seven images per listing. I also lead an ongoing 3D modelling and printing project.
-- **Touchstone Foundation** — AI & Data Engineering Intern. Built Python integrations between language models, ERPNext, and structured data.
-
-**Core tools:** Python, SQL, JavaScript, REST APIs, WebSockets, FastAPI, Frappe/ERPNext, LangChain, and n8n.
+</div>
