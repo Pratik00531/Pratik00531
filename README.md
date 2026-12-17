@@ -1,112 +1,21 @@
-# 👋 Hi, I'm Pratik Patel
+# Pratik Patel
 
-### AI/ML • Full-Stack Development • Problem Solving
+**Applied AI & Python developer** · B.Tech in Information Technology, Parul University (2026)
 
-I'm a **Computer Science Engineering student specializing in AI/ML at Parul University**, passionate about building practical software and AI-powered solutions.
+I build AI workflows that turn messy inputs into something people can use: plain-English ERP queries, live call transcripts, and repeatable business automations.
 
-I enjoy working at the intersection of **Artificial Intelligence, Full-Stack Development, and real-world problem solving** — from building AI applications to developing web platforms and experimenting with new technologies.
+[Portfolio](https://pratikpatel.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/pratik-patel-17891b23a/) · [LeetCode](https://leetcode.com/u/Divine09/) · [Codeforces](https://codeforces.com/profile/Pratikkpatelll)
 
-- 🎓 B.Tech CSE (AI/ML) — Parul University
-- 🤖 Interested in AI/ML, Generative AI & intelligent applications
-- 💻 Building with Python, JavaScript, React & Node.js
-- 🧠 Exploring LangChain, HuggingFace, RAG & Vector Search
-- 🏆 Participated in **10+ hackathons**
-- 📋 Coordinated **30+ placement drives** as Lead Placement Coordinator
-- 🚀 Always building, learning and experimenting with new ideas
+## Projects
 
----
+- **[108 Saathi](https://github.com/Pratik00531/108-saathi)** — Multilingual voice prototype for ambulance dispatchers. Streams audio over WebSockets, fills a dispatcher review card, and includes 12 synthetic test scenarios. Simulation only; not connected to emergency services. **Top 500 teams**, Scaler × Wispr Flow India Runs on Voice Hackathon, December 2026.
+- **Frappe Intelligence** — Built at Touchstone Foundation. A Python assistant turns plain-English ERPNext requests into validated Frappe ORM queries against MariaDB, with role checks.
+- **Job Discovery Automation** — A scheduled n8n workflow fetches job data through APIs, filters matches, and records them in Google Sheets.
+- **[PrediCare](https://github.com/Pratik00531/Predicare)** — Healthcare assistant prototype with document retrieval using Python, LangChain, FAISS, and Streamlit.
 
-## 💼 Experience
+## Work
 
-### 🤖 AI/ML Intern
+- **Gurubhai Equipments** — Launched and independently run [ChefGurubhai](https://www.instagram.com/chefgurubhai/), an Instagram page with AI-generated characters and approximately 8,000 organic followers. Built a Shopify workflow for seven images per listing. I also lead an ongoing 3D modelling and printing project.
+- **Touchstone Foundation** — AI & Data Engineering Intern. Built Python integrations between language models, ERPNext, and structured data.
 
-**Infosys Springboard**
-- Worked on practical AI/ML concepts and project-based implementations.
-
-**ShadowFox**
-- Worked on AI/ML projects and explored practical applications of machine learning.
-
-### 📋 Lead Placement Coordinator
-
-**Parul Institute of Engineering & Technology**
-
-- Coordinated **30+ placement drives**
-- Worked with students, recruiters and placement teams
-- Managed recruitment activities and coordination
-- Developed leadership, communication and organizational skills
-
----
-
-## 🚀 Featured Projects
-
-### 🩺 PrediCare
-AI/ML-based healthcare solution focused on predictive analysis and intelligent assistance.
-
-### 🥗 Nutrilens
-AI-powered application focused on providing nutritional insights through intelligent analysis.
-
----
-
-## 🧠 Tech Stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-### AI / ML
-
-![LangChain](https://img.shields.io/badge/LangChain-%231C3C3C.svg?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=black)
-![FAISS](https://img.shields.io/badge/FAISS-%2300A67E.svg?style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FF4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### Web Development
-
-![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
-![Redux](https://img.shields.io/badge/Redux-%23764ABC.svg?style=for-the-badge&logo=redux&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23000000.svg?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
----
-
-## 🏆 Achievements
-
-- 🏅 Participated in **10+ hackathons**
-- 📋 Coordinated **30+ placement drives** as Lead Placement Coordinator
-- 🌐 Selected for an **AI Tech Tour** featuring interactions with leaders from **Amazon, Apple and Google**
-- 🤖 Completed AI/ML internships with **Infosys Springboard** and **ShadowFox**
-
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-patel-17891b23a/)
-
----
-
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-## 👀 Profile Visitors
-
-[![Profile Visitors](https://komarev.com/ghpvc/?username=Pratik00531&label=Profile%20Views&color=0e75b6&style=for-the-badge)](https://github.com/Pratik00531)
-
----
-
-<!-- Proudly created and maintained by Pratik Patel -->
+**Core tools:** Python, SQL, JavaScript, REST APIs, WebSockets, FastAPI, Frappe/ERPNext, LangChain, and n8n.
